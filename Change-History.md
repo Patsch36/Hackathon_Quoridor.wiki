@@ -1,9 +1,9 @@
 # Gegebene Dateien:
 * GameLib:
- * ConsoleUtils
- * Coordinate
- * GameField
- * Psition
+  * ConsoleUtils
+  * Coordinate
+  * GameField
+  * Position
 * Graph:
  * Edge
  * Grapg
