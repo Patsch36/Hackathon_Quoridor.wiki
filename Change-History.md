@@ -22,4 +22,4 @@
   * LogPolicyInterface
 
 ## Änderungen
-* 
+* Outputstream Operator in der Klasse GameField hinzugefügt. (21. Juni 2021)
