@@ -20,3 +20,6 @@
   * Logger
   * LogLevel
   * LogPolicyInterface
+
+## Änderungen
+* 
